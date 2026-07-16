@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">JwtSpringBoot</string>
+
+    <string name="default_web_client_id">
+58348321792-49m2obostfhqk9g5t9akbtraqmvvm4vl.apps.googleusercontent.com
+    </string>
+
+</resources>
